@@ -1,0 +1,21 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "J2R423CTCQ.com.rimpei.walkterritory"
+        ],
+        "components": [
+          {
+            "/": "/join/",
+            "comment": "部屋の招待リンク（アプリが読むのは /join/ と /join だけ。下の階層は開かない）"
+          },
+          {
+            "/": "/join",
+            "comment": "部屋の招待リンク（末尾の / なし）"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -25,19 +25,13 @@ footer { color:var(--muted); font-size:.85rem; margin-top:40px; }
 <h1>部屋に招待されています</h1>
 <p class="sub">塗りつくせ！日本列島は、歩いた分だけ日本地図を塗るiPhoneのゲームです。</p>
 <div id="open" hidden>
-<p><a class="button" id="openLink" href="#" style="display:block;text-align:center;font-size:1.25rem;padding:18px">アプリで開く</a></p>
+<p><a class="button" id="openLink" href="#" style="display:block;text-align:center;font-size:1.2rem;padding:18px">アプリで開いて、部屋に参加する</a></p>
 </div>
 <div class="card">
-<p><strong>アプリがまだの人</strong></p>
-<p><strong>1.</strong> アプリを入れる</p>
+<p>アプリがまだの人は、入れてから上のボタンを押してください。</p>
 <p><a class="button" href="https://apps.apple.com/jp/app/id6841532331">App Storeで見る</a></p>
-<p><strong>2.</strong> 入れたら、このページに戻って「アプリで開く」を押す</p>
 </div>
-<div class="card">
-<p><strong>開かないときは</strong></p>
-<p>App Storeでアプリをアップデートしてください。招待コードをアプリの「招待コードで入る」に貼りつけても入れます。</p>
-<p id="codeRow" hidden>招待コード: <code id="code"></code> <button id="copy" type="button">コピー</button></p>
-</div>
+<p id="codeRow" hidden>開かないときの招待コード: <code id="code"></code> <button id="copy" type="button">コピー</button></p>
 <p id="bad" hidden>リンクが途中で切れているようです。招待した人に、もう一度送ってもらってください。</p>
 <script>
 (function () {
